@@ -1,6 +1,5 @@
 ```json
 {
-  "version": "0.2.0",
   "configurations": [
     {
       "name": "Debug Tests",
@@ -11,6 +10,7 @@
         "test",
         "--watchAll=false",
         "--runInBand",
+        "${relativeFile}"
       ],
       "cwd": "${workspaceRoot}",
       "console": "internalConsole",
@@ -26,6 +26,7 @@
         "test",
         "--watchAll=false",
         "--runInBand",
+        "${relativeFile}"
       ],
       "cwd": "${workspaceRoot}",
       "console": "internalConsole",
