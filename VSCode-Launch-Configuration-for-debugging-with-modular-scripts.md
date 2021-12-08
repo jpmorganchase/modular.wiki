@@ -5,32 +5,14 @@
       "name": "Debug Tests",
       "type": "node",
       "request": "launch",
-      "program": "${workspaceRoot}/node_modules/.bin/modular",
+      "program": "${workspaceRoot}/node_modules/modular-scripts/dist-cjs/cli.js",
       "args": [
         "test",
         "--watchAll=false",
-        "--runInBand",
-        "${relativeFile}"
+        "--runInBand"
       ],
       "cwd": "${workspaceRoot}",
-      "console": "internalConsole",
-      "internalConsoleOptions": "neverOpen",
-      "disableOptimisticBPs": true
-    },
-    {
-      "name": "vscode-jest-tests",
-      "type": "node",
-      "request": "launch",
-      "program": "${workspaceRoot}/node_modules/.bin/modular",
-      "args": [
-        "test",
-        "--watchAll=false",
-        "--runInBand",
-        "${relativeFile}"
-      ],
-      "cwd": "${workspaceRoot}",
-      "console": "internalConsole",
-      "internalConsoleOptions": "neverOpen",
+      "console": "integratedTerminal",
       "disableOptimisticBPs": true
     }
   ]
